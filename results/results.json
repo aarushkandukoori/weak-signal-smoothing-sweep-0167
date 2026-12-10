@@ -1,0 +1,14 @@
+{
+  "regret_none_K100": 0.7402,
+  "regret_best_K100": 0.2211,
+  "best_h_K100": 0.1299,
+  "regret_none_K400": 0.7349,
+  "regret_best_K400": 0.0485,
+  "best_h_K400": 0.1299,
+  "regret_none_K1600": 0.7332,
+  "regret_best_K1600": 0.0159,
+  "best_h_K1600": 0.0854,
+  "regret_pool_K1600": 0.8242,
+  "max_cell_snr": 0.49,
+  "slope_best_vs_K": -0.95
+}
